@@ -13,6 +13,7 @@ import CourseForm from "./components/CourseForm";
 import TransactionList from "./components/TransactionList";
 import WelcomeMessage from "./components/WelcomeMessage";
 import BookingForm from "./components/BookingForm";
+import StoreList from "./components/StoreList";
 
 
 
@@ -22,6 +23,7 @@ function App() {
     <Menu />
     <BookingForm />
     <CourseForm />
+    <StoreList />
     <Banner />
     <Features />
 
