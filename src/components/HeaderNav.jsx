@@ -19,6 +19,10 @@ function HeaderNav() {
                     <Link to="/contact" className="text-white hover:text-gray-300">
                         Contact
                     </Link>
+
+                    <Link to="/dashboard" className="text-white hover:text-gray-300">
+                        Dashboard
+                    </Link>
         </nav>
         </header>
     );
